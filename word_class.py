@@ -14,7 +14,8 @@ class Word:
         return cls("dupa", english)
 
     def __str__(self):
-        return f"{self.english} -- {self.polish}"
+        return f"{self.polish} -- {self.english}"
+
 
 
 
